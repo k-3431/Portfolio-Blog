@@ -1,7 +1,7 @@
 ---
 title: 戀綜125 — 舞台視覺與 VJ
 date: "2026-03"
-image: "/images/love-variety-125/love125-cover.png"
+image: "/images/love-variety-125/love125-cover.jpg"
 excerpt: 獨立歌手現場演出的舞台視覺設計，包含主視覺投影、VJ 即時演出、身控樂器互動裝置與 Ableton 音樂整合。
 category: 專案
 tags: ["現場演出", "VJ", "TouchDesigner", "Resolume Arena", "Ableton Live", "Mediapipe", "Pepper's Ghost", "女巫店"]
@@ -33,7 +33,7 @@ tags: ["現場演出", "VJ", "TouchDesigner", "Resolume Arena", "Ableton Live", 
     <p>女巫店的空間本來就乾淨、偏清新，白牆帶著手抹的粗糙質感。</p>
     <p>投影就維持乾淨，讓插畫的高彩度自己撐住畫面，不蓋掉牆面的質感。</p>
   </div>
-  <img src="/images/love-variety-125/love125-venue.jpg" alt="女巫店 — 場地空間" loading="lazy" />
+  <img src="/images/love-variety-125/love125-venue.webp" alt="女巫店 — 場地空間" loading="lazy" />
 </div>
 
 場景用高彩度的 2D 手繪插畫，建構一個不存在的甜美世界，直接投在女巫店的白牆上。
@@ -49,9 +49,9 @@ tags: ["現場演出", "VJ", "TouchDesigner", "Resolume Arena", "Ableton Live", 
 三個主要場景。插畫由合作插畫家以 Dreamina（AI 影像生成）輔助繪製，我再透過 After Effects 做合成與動畫處理。
 
 <div class="media-grid three">
-  <img src="/images/love-variety-125/love125-scene-livingroom.jpg" alt="客廳場景 — 粉紅沙發、綠地毯" loading="lazy" />
-  <img src="/images/love-variety-125/love125-scene-kitchen.jpg" alt="廚房場景 — 粉色調烹飪空間" loading="lazy" />
-  <img src="/images/love-variety-125/love125-scene-pool.jpg" alt="泳池場景 — 棕櫚樹、躺椅" loading="lazy" />
+  <img src="/images/love-variety-125/love125-scene-livingroom.webp" alt="客廳場景 — 粉紅沙發、綠地毯" loading="lazy" />
+  <img src="/images/love-variety-125/love125-scene-kitchen.webp" alt="廚房場景 — 粉色調烹飪空間" loading="lazy" />
+  <img src="/images/love-variety-125/love125-scene-pool.webp" alt="泳池場景 — 棕櫚樹、躺椅" loading="lazy" />
 </div>
 
 客廳是主要的談話場景，粉色沙發搭配綠色地毯，牆上掛著小幅插畫。整個空間刻意做得像兒童繪本的插圖——過度乾淨、過度甜美。
@@ -77,10 +77,10 @@ tags: ["現場演出", "VJ", "TouchDesigner", "Resolume Arena", "Ableton Live", 
     <strong>iPad</strong> — 小雕像投影控制<br>
     <strong>Monitor</strong> — Mediapipe 追蹤監看</p>
   </div>
-  <img src="/images/love-variety-125/love125-arena.jpg" alt="Resolume Arena — VJ 系統畫面" loading="lazy" />
+  <img src="/images/love-variety-125/love125-arena.webp" alt="Resolume Arena — VJ 系統畫面" loading="lazy" />
 </div>
 
-<img src="/images/love-variety-125/love125-mapping.png" alt="投影對位圖" loading="lazy" />
+<img src="/images/love-variety-125/love125-mapping.webp" alt="投影對位圖" loading="lazy" />
 <div class="caption">投影對位圖 — 上方黑條 1920×165、主畫面 1920×915，中央剪影對應女巫店牆上的木招牌</div>
 
 開場的〈成癮〉與壓軸的〈飛翔〉是 TouchDesigner 即時互動視覺，中間的〈Does it call love〉〈女賊〉〈Stranger〉則是預渲染的 loop 影片，現場在 Resolume 裡根據表演狀態即時切換和混合。

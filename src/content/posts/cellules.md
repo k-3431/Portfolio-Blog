@@ -42,7 +42,7 @@ Cellules — 小房間，也是生命最小的單元。一座城市的記憶，�
   </div>
 </div>
 
-![Cellules 主視覺 — 絲線球體](/images/cellules/hero.jpeg)
+![Cellules 主視覺 — 絲線球體](/images/cellules/hero.webp)
 
 ---
 
@@ -57,9 +57,9 @@ Cellules — 小房間，也是生命最小的單元。一座城市的記憶，�
 你還沒走進去，但你知道那是台北。天際線、山與樓的交界、高架橋的弧線、整條街的縱深。色調偏冷、抽離，像一段還沒想起來的記憶。
 
 <div class="media-grid three">
-  <img src="/images/cellules/a1.jpeg" alt="斜張橋逆光" loading="lazy" />
-  <img src="/images/cellules/a2.jpeg" alt="仰拍高樓" loading="lazy" />
-  <img src="/images/cellules/a3.jpeg" alt="河岸橋墩與釣客" loading="lazy" />
+  <img src="/images/cellules/a1.webp" alt="斜張橋逆光" loading="lazy" />
+  <img src="/images/cellules/a2.webp" alt="仰拍高樓" loading="lazy" />
+  <img src="/images/cellules/a3.webp" alt="河岸橋墩與釣客" loading="lazy" />
 </div>
 
 ### 中 — 場所
@@ -67,20 +67,20 @@ Cellules — 小房間，也是生命最小的單元。一座城市的記憶，�
 你到了某個地方，但還沒聚焦在任何瞬間。巷弄、市場、騎樓、廟口、捷運月台、公園一角。有人的存在感但不是特寫，記憶開始有溫度。
 
 <div class="media-row">
-  <img src="/images/cellules/b1.jpeg" alt="街角招牌與行人" loading="lazy" />
-  <img src="/images/cellules/b2.jpeg" alt="街上行人" loading="lazy" />
+  <img src="/images/cellules/b1.webp" alt="街角招牌與行人" loading="lazy" />
+  <img src="/images/cellules/b2.webp" alt="街上行人" loading="lazy" />
 </div>
 
-![俯瞰大廳人群](/images/cellules/b3.jpeg)
+![俯瞰大廳人群](/images/cellules/b3.webp)
 
 ### 近 — 細節
 
 記憶真正住的地方。攤販的手、褪色招牌、鐵窗植物、機車上的雨珠、便當油光。沒有全景、沒有地標，越私密越小的碎片反而越強烈。
 
 <div class="media-grid three">
-  <img src="/images/cellules/c1.jpeg" alt="鐵窗衣架光影" loading="lazy" />
-  <img src="/images/cellules/c2.jpeg" alt="鐵皮牆前盆栽" loading="lazy" />
-  <img src="/images/cellules/c3.jpeg" alt="欄杆藤蔓與光" loading="lazy" />
+  <img src="/images/cellules/c1.webp" alt="鐵窗衣架光影" loading="lazy" />
+  <img src="/images/cellules/c2.webp" alt="鐵皮牆前盆栽" loading="lazy" />
+  <img src="/images/cellules/c3.webp" alt="欄杆藤蔓與光" loading="lazy" />
 </div>
 
 ---
@@ -186,7 +186,7 @@ Cellules — 小房間，也是生命最小的單元。一座城市的記憶，�
 
 ## 成果 — 互動裝置
 
-![Cellules 互動裝置實機畫面](/images/cellules/result_device.jpeg)
+![Cellules 互動裝置實機畫面](/images/cellules/result_device.webp)
 
 <div class="layout-h">
   <div class="layout-text">
@@ -200,7 +200,7 @@ Cellules — 小房間，也是生命最小的單元。一座城市的記憶，�
 </div>
 
 <div class="video-embed" style="aspect-ratio: 4/3" data-id="VAQUE7E-UkY">
-  <img src="/images/cellules/video-install-thumb.jpg" alt="Cellules Interactive Installation" />
+  <img src="/images/cellules/video-install-thumb.webp" alt="Cellules Interactive Installation" />
   <div class="play-btn"></div>
 </div>
 <div class="caption">互動裝置操作紀錄</div>
@@ -214,14 +214,14 @@ Cellules — 小房間，也是生命最小的單元。一座城市的記憶，�
 展場入口的橫幅動態：黑 → 純絲線球體 → 照片球體 → Motion Title → MediaPipe 手勢 → Motion Ending。
 
 <div class="video-embed" style="aspect-ratio: 16/9" data-id="yBs8omXAOso">
-  <img src="/images/cellules/video-film-thumb.jpg" alt="Cellules LVS Film" />
+  <img src="/images/cellules/video-film-thumb.webp" alt="Cellules LVS Film" />
   <div class="play-btn"></div>
 </div>
 <div class="caption">Cellules — LVS 完整影片</div>
 
-![Cellules LVS 全景 01](/images/cellules/result_lvs1.jpeg)
+![Cellules LVS 全景 01](/images/cellules/result_lvs1.webp)
 
-![Cellules LVS 全景 02](/images/cellules/result_lvs2.jpeg)
+![Cellules LVS 全景 02](/images/cellules/result_lvs2.webp)
 
 ---
 
@@ -230,15 +230,15 @@ Cellules — 小房間，也是生命最小的單元。一座城市的記憶，�
 ## 成果 — 主視覺海報
 
 <div style="max-width: 420px; margin: 2em auto;">
-  <img src="/images/cellules/result_poster_main.jpg" alt="Cellules 展場主視覺海報" loading="lazy" />
+  <img src="/images/cellules/result_poster_main.webp" alt="Cellules 展場主視覺海報" loading="lazy" />
 </div>
 <div class="caption">展場主視覺</div>
 
 <div class="media-grid two">
-  <img src="/images/cellules/result_poster1.jpeg" alt="主視覺海報 01" loading="lazy" />
-  <img src="/images/cellules/result_poster2.jpeg" alt="主視覺海報 02" loading="lazy" />
-  <img src="/images/cellules/result_poster3.jpeg" alt="主視覺海報 03" loading="lazy" />
-  <img src="/images/cellules/result_poster4.jpeg" alt="主視覺海報 04" loading="lazy" />
+  <img src="/images/cellules/result_poster1.webp" alt="主視覺海報 01" loading="lazy" />
+  <img src="/images/cellules/result_poster2.webp" alt="主視覺海報 02" loading="lazy" />
+  <img src="/images/cellules/result_poster3.webp" alt="主視覺海報 03" loading="lazy" />
+  <img src="/images/cellules/result_poster4.webp" alt="主視覺海報 04" loading="lazy" />
 </div>
 
 ---
@@ -250,15 +250,15 @@ Cellules — 小房間，也是生命最小的單元。一座城市的記憶，�
 147 張照片之外的另一條敘事線：以散文與攝影並置的小冊，遠中近三章，跟著互動裝置同一套距離結構走。
 
 <div class="media-row">
-  <img src="/images/cellules/result_book_cover.jpeg" alt="攝影集封面" loading="lazy" />
-  <img src="/images/cellules/result_book_back.jpeg" alt="攝影集封底" loading="lazy" />
+  <img src="/images/cellules/result_book_cover.webp" alt="攝影集封面" loading="lazy" />
+  <img src="/images/cellules/result_book_back.webp" alt="攝影集封底" loading="lazy" />
 </div>
 
-![攝影集內頁 — 引](/images/cellules/result_book_p1.jpeg)
+![攝影集內頁 — 引](/images/cellules/result_book_p1.webp)
 
-![攝影集內頁](/images/cellules/result_book_p2.jpeg)
+![攝影集內頁](/images/cellules/result_book_p2.webp)
 
-![攝影集內頁](/images/cellules/result_book_p3.jpeg)
+![攝影集內頁](/images/cellules/result_book_p3.webp)
 
 ---
 

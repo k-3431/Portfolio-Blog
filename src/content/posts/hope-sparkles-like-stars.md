@@ -35,7 +35,7 @@ tags: ["音畫互動", "TouchDesigner", "粒子系統", "星星", "閃爍", "微
 
 歌曲從暗場開始。細胞狀的粒子從中心向外延展，像神經突觸在黑暗中試探性地生長。所有元素都是白色，在全黑的背景裡勉強成形。
 
-<img src="/images/hope-sparkles/1.jpg" alt="細胞與神經元 — 光的核心" />
+<img src="/images/hope-sparkles/1.webp" alt="細胞與神經元 — 光的核心" />
 
 </div>
 
@@ -48,8 +48,8 @@ tags: ["音畫互動", "TouchDesigner", "粒子系統", "星星", "閃爍", "微
 隨著吉他與碎拍進入，畫面開始加入電視雜訊般的干擾紋理。原本乾淨的粒子結構被訊號噪點侵蝕，輪廓開始模糊、流動。
 
 <div class="media-row">
-  <img src="/images/hope-sparkles/2.jpg" alt="疊加前 — 有機光團" />
-  <img src="/images/hope-sparkles/3.jpg" alt="疊加後 — 雜訊與動態模糊" />
+  <img src="/images/hope-sparkles/2.webp" alt="疊加前 — 有機光團" />
+  <img src="/images/hope-sparkles/3.webp" alt="疊加後 — 雜訊與動態模糊" />
 </div>
 <div class="caption">左：疊加前 ／ 右：加入電視雜訊效果</div>
 
@@ -62,8 +62,8 @@ tags: ["音畫互動", "TouchDesigner", "粒子系統", "星星", "閃爍", "微
 粒子場從中心結構向外擴散，開始佔據整個畫面。一副的結構在淡出中逐漸消散，風車般的粒子雲在暗場中旋轉，為進入二主積蓄能量。
 
 <div class="media-row">
-  <img src="/images/hope-sparkles/4.jpg" alt="螺旋星塵" />
-  <img src="/images/hope-sparkles/5.jpg" alt="風車狀粒子雲" />
+  <img src="/images/hope-sparkles/4.webp" alt="螺旋星塵" />
+  <img src="/images/hope-sparkles/5.webp" alt="風車狀粒子雲" />
 </div>
 
 ---
@@ -77,12 +77,12 @@ tags: ["音畫互動", "TouchDesigner", "粒子系統", "星星", "閃爍", "微
 二主開始，同一個核心結構從黑白翻轉為彩色。這是整首歌視覺張力最大的轉換——前段所有壓抑的情緒在色彩湧入的瞬間被釋放。
 
 <div class="media-row">
-  <img src="/images/hope-sparkles/6.jpg" alt="二主前 — 黑白星芒" />
-  <img src="/images/hope-sparkles/8.jpg" alt="二主後 — 彩色綻放" />
+  <img src="/images/hope-sparkles/6.webp" alt="二主前 — 黑白星芒" />
+  <img src="/images/hope-sparkles/8.webp" alt="二主後 — 彩色綻放" />
 </div>
 <div class="caption">左：黑白 — 壓抑的核心 ／ 右：彩色 — 張力釋放</div>
 
-<img src="/images/hope-sparkles/7.jpg" alt="彩色轉換" />
+<img src="/images/hope-sparkles/7.webp" alt="彩色轉換" />
 
 </div>
 
@@ -94,7 +94,7 @@ tags: ["音畫互動", "TouchDesigner", "粒子系統", "星星", "閃爍", "微
 
 色彩進入後不再退場。花瓣般的粒子結構從隧道深處湧出，藍紫色的星雲開始聚合，畫面密度與飽和度持續攀升。
 
-<img src="/images/hope-sparkles/9.jpg" alt="星雲聚合" />
+<img src="/images/hope-sparkles/9.webp" alt="星雲聚合" />
 
 ---
 
@@ -107,8 +107,8 @@ tags: ["音畫互動", "TouchDesigner", "粒子系統", "星星", "閃爍", "微
 所有視覺層在這裡同時爆發。金黃色的放射紋理層層疊加，左右對稱的粒子結構像蝴蝶展翅，邊緣帶著青色的電弧。這是整首歌最亮、最滿的一幀。
 
 <div class="media-row">
-  <img src="/images/hope-sparkles/10.jpg" alt="金黃放射" />
-  <img src="/images/hope-sparkles/11.jpg" alt="對稱爆發 — 高潮段" />
+  <img src="/images/hope-sparkles/10.webp" alt="金黃放射" />
+  <img src="/images/hope-sparkles/11.webp" alt="對稱爆發 — 高潮段" />
 </div>
 
 </div>
@@ -121,7 +121,7 @@ tags: ["音畫互動", "TouchDesigner", "粒子系統", "星星", "閃爍", "微
 
 能量消散後，畫面回到最暗的狀態。深綠色的枝狀結構在黑暗中微弱呼吸，像是一切燃燒殆盡後留下的餘燼。
 
-<img src="/images/hope-sparkles/12.jpg" alt="暗場收斂" />
+<img src="/images/hope-sparkles/12.webp" alt="暗場收斂" />
 
 ---
 
@@ -132,17 +132,17 @@ tags: ["音畫互動", "TouchDesigner", "粒子系統", "星星", "閃爍", "微
 各段視覺素材在 TouchDesigner 中以粒子系統與音訊驅動生成，部分段落經 After Effects 預渲染，最後於 Resolume Arena 合成輸出。
 
 <div class="media-row">
-  <img src="/images/hope-sparkles/ae.png" alt="After Effects — 合成時間軸" />
-  <img src="/images/hope-sparkles/arena.png" alt="Resolume Arena — 合成輸出" />
+  <img src="/images/hope-sparkles/ae.webp" alt="After Effects — 合成時間軸" />
+  <img src="/images/hope-sparkles/arena.webp" alt="Resolume Arena — 合成輸出" />
 </div>
 
 <div class="media-grid three">
-  <img src="/images/hope-sparkles/cells.png" alt="TouchDesigner — 細胞粒子模組" />
-  <img src="/images/hope-sparkles/bubble-b.png" alt="TouchDesigner — 流體泡泡" />
-  <img src="/images/hope-sparkles/star.png" alt="TouchDesigner — 星塵放射" />
-  <img src="/images/hope-sparkles/sun.png" alt="TouchDesigner — 太陽粒子" />
-  <img src="/images/hope-sparkles/fish.png" alt="TouchDesigner — 魚形粒子" />
-  <img src="/images/hope-sparkles/phenix.png" alt="TouchDesigner — 鳳凰粒子" />
+  <img src="/images/hope-sparkles/cells.webp" alt="TouchDesigner — 細胞粒子模組" />
+  <img src="/images/hope-sparkles/bubble-b.webp" alt="TouchDesigner — 流體泡泡" />
+  <img src="/images/hope-sparkles/star.webp" alt="TouchDesigner — 星塵放射" />
+  <img src="/images/hope-sparkles/sun.webp" alt="TouchDesigner — 太陽粒子" />
+  <img src="/images/hope-sparkles/fish.webp" alt="TouchDesigner — 魚形粒子" />
+  <img src="/images/hope-sparkles/phenix.webp" alt="TouchDesigner — 鳳凰粒子" />
 </div>
 
 ---
@@ -168,8 +168,8 @@ tags: ["音畫互動", "TouchDesigner", "粒子系統", "星星", "閃爍", "微
 ## 現場
 
 <div class="media-row">
-  <img src="/images/hope-sparkles/live-1.jpg" alt="現場 — 白色粒子投影" />
-  <img src="/images/hope-sparkles/live-2.jpg" alt="現場 — 色彩爆發" />
+  <img src="/images/hope-sparkles/live-1.webp" alt="現場 — 白色粒子投影" />
+  <img src="/images/hope-sparkles/live-2.webp" alt="現場 — 色彩爆發" />
 </div>
 
 <img src="/images/hope-sparkles/cover.jpg" alt="現場全景" />
